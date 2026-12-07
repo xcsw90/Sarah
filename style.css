@@ -267,3 +267,6 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 6vw; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .typed { width: 40ch; border: 0; }
 }
+
+/* Anchor links from the CV land below the sticky nav */
+.project { scroll-margin-top: 90px; }
