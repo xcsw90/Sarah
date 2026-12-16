@@ -270,3 +270,6 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 6vw; }
 
 /* Anchor links from the CV land below the sticky nav */
 .project { scroll-margin-top: 90px; }
+.role-list { list-style: none; margin: 1rem 0 0; color: var(--muted); max-width: 820px; }
+.role-list li { padding-left: 1.2rem; position: relative; margin-bottom: .3rem; }
+.role-list li::before { content: ">"; position: absolute; left: 0; color: var(--cyan); font-family: var(--mono); }
